@@ -44,7 +44,7 @@ Name comparison ignores case, surrounding whitespace, and repeated spaces.
 - **C#### G##** can apply to every program. Only a Mechatronics stream 8 application guarantees an offer at any mark. Mechatronics stream 4 and all other applications use their normal in-game odds.
 - **M##### O##**: a **78.0%** Grade 12 average and the special result **“You only got into math.”** This ends that admissions run.
 - **T#### Z###**: forces **Devil difficulty**, even if Cozy was selected: $2,800 starting cash, 42 preparation, 1.7× positive stress, weaker gains, faster preparation decay, higher fees, tougher interviews, and one burnout recovery before the run ends. Existing Terry saves also load into Devil mode.
-Blurred due to publicity and privacy, but those 3 you know who you are!
+\n Blurred due to publicity and privacy, but those 3 you know who you are!🤨
 
 ### Controls
 
